@@ -1,0 +1,5 @@
+*{box-sizing:border-box}body{margin:0;background:#EEF1F5;color:#0F172A;font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;line-height:1.6;padding:16px 20px}
+header{max-width:900px;margin:0 auto 14px}h1{margin:0;font-size:1.5rem}h1 span{font-size:.95rem;font-weight:400;color:#5B6B82}p{margin:4px 0}
+nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center}button{font:inherit;font-weight:700;min-height:44px;padding:8px 14px;border-radius:12px;border:1.5px solid #D5DCE5;background:#fff;color:inherit;cursor:pointer}a{color:#C2410C;font-weight:700}
+.stage{display:flex;flex-wrap:wrap;gap:28px;justify-content:center}figure{margin:0;text-align:center}figcaption{font-weight:700;margin-bottom:6px}
+iframe{width:min(395px,calc(100vw - 40px));height:740px;border:10px solid #111;border-radius:40px;background:#A9A9CC;display:block}

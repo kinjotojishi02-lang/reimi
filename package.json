@@ -1,0 +1,11 @@
+{
+  "name": "raimy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "レイミー：押した瞬間の場所だけを家族に届ける「今から帰る」アプリ",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "web-push": "^4.0.0" }
+}

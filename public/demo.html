@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>レイミー デモ</title><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="demo.css"></head>
+<body>
+<header><h1>レイミー <span>1台で両方の画面を試す</span></h1><p>左の「今から帰る」を押すと、右のママに届きます。場所の変更と時間送りは、左の「お試し設定」にあります。</p>
+<nav><button id="reset">新しく始める</button><a href="index.html">自分のスマホで使う</a></nav></header>
+<div class="stage"><figure><figcaption>ゆうと（子ども）</figcaption><iframe id="child" title="子どものスマホ" allow="geolocation"></iframe></figure>
+<figure><figcaption>ママ</figcaption><iframe id="parent" title="ママのスマホ" allow="autoplay"></iframe></figure></div>
+<script src="core.js"></script><script src="demo.js"></script></body></html>

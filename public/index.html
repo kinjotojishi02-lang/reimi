@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>レイミー</title>
+<meta name="description" content="押した瞬間の場所だけを家族に届ける「今から帰る」アプリ">
+<meta name="theme-color" content="#A9A9CC">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="レイミー">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="screen">
+  <main id="home"></main>
+  <section id="detail" aria-label="レイミー くわしい画面" inert></section>
+  <div id="shade" hidden></div>
+  <section id="sheet" role="dialog" aria-label="お試し設定" inert><div id="sheetBody"></div></section>
+  <button id="banner" aria-live="assertive"></button>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="net" role="status" hidden>つながっていません。つなぎ直しています…</div>
+</div>
+<script src="core.js"></script>
+<script src="qrcode.js"></script>
+<script src="leaflet/leaflet.js"></script>
+<script src="places.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
